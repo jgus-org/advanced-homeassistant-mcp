@@ -6,10 +6,10 @@
 [![Docker](https://shieldcn.dev/badge/docker-ghcr.io-2496ED.png?size=xs)](https://github.com/jango-blockchained/advanced-homeassistant-mcp/pkgs/container/advanced-homeassistant-mcp)
 [![CI](https://shieldcn.dev/github/ci/jango-blockchained/advanced-homeassistant-mcp.png?size=xs)](https://github.com/jango-blockchained/advanced-homeassistant-mcp/actions)
 [![Bun](https://shieldcn.dev/badge/runtime-bun-000000.png?size=xs)](https://bun.sh)
-[![Node](https://shieldcn.dev/badge/node-%3E18-339933.png?size=xs)](https://nodejs.org)
+[![Node](https://shieldcn.dev/badge/node-%3E%3D20-339933.png?size=xs)](https://nodejs.org)
 [![License](https://shieldcn.dev/github/license/jango-blockchained/advanced-homeassistant-mcp.png?size=xs)](LICENSE)
 
-> **Talk to your house.** Your AI assistant (Claude, GPT, Cursor, Copilot) — connected to Home Assistant through the Model Context Protocol. 40+ tools, three transports, one `bunx` command.
+> **Talk to your house.** Your AI assistant (Claude, GPT, Cursor, Copilot) — connected to Home Assistant through the Model Context Protocol. See the [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/) for available commands, three transports, and one `bunx` command.
 
 ```bash
 # ⚡ Fastest way to try it
@@ -105,11 +105,9 @@ npx @smithery/cli install @jango-blockchained/homeassistant-mcp --client claude
 | **Smithery** (easiest) | `npx @smithery/cli install @jango-blockchained/homeassistant-mcp --client claude`                        |
 | **bunx** (no install)  | `bunx github:jango-blockchained/advanced-homeassistant-mcp`                                              |
 | **npx**                | `npx @jango-blockchained/homeassistant-mcp@latest`                                                       |
-| **Docker**             | `docker run -d -p 7123:7123 --env-file .env ghcr.io/jango-blockchained/advanced-homeassistant-mcp:1.6.1` |
+| **Docker**             | `docker run -d -p 7123:7123 --env-file .env ghcr.io/jango-blockchained/advanced-homeassistant-mcp:latest` |
 | **From source**        | `git clone ... && bun install && bun run build && bun run start:stdio`                                   |
 | **npm global**         | `npm add -g @jango-blockchained/homeassistant-mcp && homeassistant-mcp`                                  |
-
-> **Docker tags**: `latest`, `1.6.1`, `1.6`, `1`, `dev`
 
 ---
 
@@ -130,10 +128,10 @@ Once connected, you talk to your house like you talk to a human:
 "Analyze my light usage patterns"
 ```
 
-Every command maps to one of **40+ tools** — lights, climate, media, locks, covers, fans, vacuums, alarms, scenes, automations, notifications, history, energy monitoring, maintenance, and more.
+Every command maps to a tool in the [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/) — lights, climate, media, locks, covers, fans, vacuums, alarms, scenes, automations, notifications, history, energy monitoring, maintenance, and more.
 
 <details>
-<summary><strong>Full tool reference</strong> (all 41 tools)</summary>
+<summary><strong>Full tool reference</strong></summary>
 
 | Category            | Tools                                                 |
 | ------------------- | ----------------------------------------------------- |
@@ -195,7 +193,7 @@ See the [Speech Features Guide](https://jango-blockchained.github.io/advanced-ho
               └────────────┘      └──────────────┘
 ```
 
-Three transports, one codebase. Pick the one that fits your setup — all expose the same 40+ tools.
+Three transports, one codebase. Pick the one that fits your setup — all expose the same [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/).
 
 ---
 
@@ -237,7 +235,7 @@ Built with [Bun](https://bun.sh), TypeScript, and [fastmcp](https://github.com/p
 
 ## 📖 Docs
 
-Full documentation lives at **[jango-blockchained.github.io/advanced-homeassistant-mcp](https://jango-blockchained.github.io/advanced-homeassistant-mcp/)** — covers installation, configuration, all 41 tools, deployment (HTTP, STDIO, Smithery), architecture deep-dives, and guides.
+Full documentation lives at **[jango-blockchained.github.io/advanced-homeassistant-mcp](https://jango-blockchained.github.io/advanced-homeassistant-mcp/)** — covers installation, configuration, the tools reference, deployment (HTTP, STDIO, Smithery), architecture deep-dives, and guides.
 
 ---
 

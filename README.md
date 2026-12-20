@@ -10,6 +10,7 @@
 [![License](https://shieldcn.dev/github/license/jango-blockchained/advanced-homeassistant-mcp.png?size=xs)](LICENSE)
 
 > **Talk to your house.** Your AI assistant (Claude, GPT, Cursor, Copilot) — connected to Home Assistant through the Model Context Protocol. 40+ tools, three transports, one `bunx` command.
+> **Talk to your house.** Your AI assistant (Claude, GPT, Cursor, Copilot) — connected to Home Assistant through the Model Context Protocol. See the [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/) for available commands, three transports, and one `bunx` command.
 
 ```bash
 # ⚡ Fastest way to try it
@@ -131,6 +132,7 @@ Once connected, you talk to your house like you talk to a human:
 ```
 
 Every command maps to one of **40+ tools** — lights, climate, media, locks, covers, fans, vacuums, alarms, scenes, automations, notifications, history, energy monitoring, maintenance, and more.
+Every command maps to a tool in the [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/) — lights, climate, media, locks, covers, fans, vacuums, alarms, scenes, automations, notifications, history, energy monitoring, maintenance, and more.
 
 <details>
 <summary><strong>Full tool reference</strong> (all 41 tools)</summary>
@@ -196,6 +198,7 @@ See the [Speech Features Guide](https://jango-blockchained.github.io/advanced-ho
 ```
 
 Three transports, one codebase. Pick the one that fits your setup — all expose the same 40+ tools.
+Three transports, one codebase. Pick the one that fits your setup — all expose the same [tools reference](https://jango-blockchained.github.io/advanced-homeassistant-mcp/).
 
 ---
 

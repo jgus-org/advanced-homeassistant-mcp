@@ -19,11 +19,11 @@ bun x astro check # type check
 
 ```
 src/
-├── content/         # MDX content collections (added in subtask 6)
+├── content/         # MDX content collections
 ├── components/      # Astro + React UI components
-├── layouts/         # BaseLayout, DocLayout (added in subtask 4)
+├── layouts/         # BaseLayout, DocLayout
 ├── lib/             # Utilities (cn())
-├── nav.ts           # Sidebar navigation config (added in subtask 4)
+├── nav.ts           # Sidebar navigation config
 ├── pages/           # Routes
 └── styles/
     └── global.css   # Tailwind v4 + CSS variable theme tokens
